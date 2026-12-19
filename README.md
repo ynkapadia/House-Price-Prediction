@@ -53,8 +53,7 @@ House-Price-Prediction/
 ├── House_Price_Prediction.ipynb
 ├── requirements.txt
 ├── README.md
-└── real+estate+valuation+data+set/
-    └── Real estate valuation data set.xlsx
+└── Real estate valuation data set.xlsx
 ```
 
 ## Tools used
